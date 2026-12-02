@@ -1,0 +1,7 @@
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/autosense_fundo</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_marca</item>
+        <item name="android:windowBackground">@color/autosense_fundo</item>
+    </style>
+</resources>

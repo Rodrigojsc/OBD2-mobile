@@ -1,0 +1,4 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="@color/autosense_rubi" android:pathData="M0,0h48v48h-48z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M13,15h22l4,11v10h-5v-4h-20v4h-5v-10zM16,18l-2,7h20l-2,-7zM14,27a2,2 0,1 0,0.1 0zM34,27a2,2 0,1 0,0.1 0z" />
+</vector>
