@@ -1,5 +1,0 @@
-# Projeto Flutter Android. Caminhos locais do SDK são gerados no computador do usuário.
-version:
-  revision: "c197ca5199e9ee5661e865596c9c07294dfab51c"
-  channel: "stable"
-project_type: app

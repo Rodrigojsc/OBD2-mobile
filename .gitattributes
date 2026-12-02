@@ -1,5 +1,0 @@
-* text=auto
-/android/gradlew text eol=lf
-*.bat text eol=crlf
-*.jar binary
-/native_test/fixtures/*.csv text eol=crlf
