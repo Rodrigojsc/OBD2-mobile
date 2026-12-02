@@ -1,0 +1,1 @@
+ C:\\Users\\Administrador\\Downloads\\AutoSense_Rubi_Mobile\ (1)\\autosense_mobile\\.dart_tool\\flutter_build\\19219ca6d48f6cf700280520090faa8d\\native_assets.json: 

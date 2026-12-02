@@ -1,0 +1,1 @@
+ C:\\Users\\Administrador\\Downloads\\AutoSense_Rubi_Mobile\ (1)\\autosense_mobile\\.dart_tool\\flutter_build\\a15d2c918e16cc28333a2bc3d98b26d4\\dart_build_result.json: 
